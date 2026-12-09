@@ -59,8 +59,8 @@
 
 <div align="center">
 
-<a href="https://github.com/Nussssu"><img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=Nussssu&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" /></a>
-<a href="https://github.com/Nussssu"><img height="180" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Nussssu&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="Top languages" /></a>
+<a href="https://github.com/Nussssu"><img height="180" src="assets/github-stats.svg" alt="GitHub stats" /></a>
+<a href="https://github.com/Nussssu"><img height="180" src="assets/top-langs.svg" alt="Top languages" /></a>
 
 </div>
 
