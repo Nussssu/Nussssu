@@ -59,8 +59,8 @@
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Nussssu&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nussssu&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="Top languages" />
+<img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=Nussssu&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
+<img height="180" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Nussssu&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="Top languages" />
 
 </div>
 
@@ -72,11 +72,7 @@
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Nussssu&theme=react-dark&hide_border=true&area=true&bg_color=0d1117&color=6366f1&line=ec4899&point=ffffff" alt="Contribution graph" />
-
-<br/><br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Nussssu&theme=radical&no-frame=true&row=1&column=7" alt="Trophies" />
+<img width="95%" src="https://ghchart.rshah.org/6366f1/Nussssu" alt="Contribution graph" />
 
 </div>
 
