@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:EC4899&height=200&section=header&text=Nusrat%20Jahan%20Ankhi&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer&descSize=20&descAlignY=60" width="100%" alt="header" />
+<a href="https://github.com/Nussssu"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:EC4899&height=200&section=header&text=Nusrat%20Jahan%20Ankhi&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer&descSize=20&descAlignY=60" width="100%" alt="header" /></a>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B+I'm+Nusrat+Jahan+Ankhi;Full+Stack+Developer;I+build+clean%2C+fast+%26+scalable+web+apps;Always+learning%2C+always+shipping+%F0%9F%9A%80" alt="Typing SVG" /></a>
+<a href="https://github.com/Nussssu"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B+I'm+Nusrat+Jahan+Ankhi;Full+Stack+Developer;I+build+clean%2C+fast+%26+scalable+web+apps;Always+learning%2C+always+shipping+%F0%9F%9A%80" alt="Typing SVG" /></a>
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=Nussssu&label=Profile%20Views&color=6366f1&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/Nussssu?style=for-the-badge&logo=github&color=ec4899)
+<a href="https://github.com/Nussssu"><img src="https://komarev.com/ghpvc/?username=Nussssu&label=Profile%20Views&color=6366f1&style=for-the-badge" alt="Profile Views" /></a>
+<a href="https://github.com/Nussssu"><img src="https://img.shields.io/github/followers/Nussssu?style=for-the-badge&logo=github&color=ec4899" alt="Followers" /></a>
 
 </div>
 
@@ -27,16 +27,16 @@
 
 <div align="center">
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+<a href="https://github.com/Nussssu"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" /></a>
+<a href="https://github.com/Nussssu"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /></a>
+<a href="https://github.com/Nussssu"><img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue.js" /></a>
+<a href="https://github.com/Nussssu"><img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" /></a>
+<a href="https://github.com/Nussssu"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /></a>
+<a href="https://github.com/Nussssu"><img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" /></a>
+<a href="https://github.com/Nussssu"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" /></a>
+<a href="https://github.com/Nussssu"><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" /></a>
+<a href="https://github.com/Nussssu"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" /></a>
+<a href="https://github.com/Nussssu"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
 </div>
 
@@ -46,12 +46,12 @@
 
 | Project | Description | Tech |
 | :-- | :-- | :-- |
-| [🏠 HomeTech](https://github.com/Nussssu/HomeTech) | Home technology web platform | ![PHP](https://img.shields.io/badge/-PHP-777BB4?logo=php&logoColor=white) |
-| [🏥 Meena-IVF-Redesign](https://github.com/Nussssu/Meena-IVF-Redesign) | Modern redesign of a healthcare/IVF website | ![TS](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white) |
-| [🎤 Freelencer-Summit-Bangladesh2026](https://github.com/Nussssu/Freelencer-Summit-Bangladesh2026) | Event website for Freelancer Summit Bangladesh 2026 | ![PHP](https://img.shields.io/badge/-PHP-777BB4?logo=php&logoColor=white) |
-| [👟 shoe_e-commerce](https://github.com/Nussssu/shoe_e-commerce) | Shoe e-commerce store | ![JS](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black) |
-| [🧠 MRI_Brain_Tumor_Prediction](https://github.com/Nussssu/MRI_Brain_Tumor_Prediction) | Multiclass brain tumor classification from MRI images using Deep Learning | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) |
-| [🩺 Diabetes-Classification-with-ML](https://github.com/Nussssu/Diabetes-Classification-with-ML) | Diabetes classification with machine learning | ![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?logo=jupyter&logoColor=white) |
+| [🏠 HomeTech](https://github.com/Nussssu/HomeTech) | Home technology web platform | <a href="https://github.com/Nussssu"><img src="https://img.shields.io/badge/-PHP-777BB4?logo=php&logoColor=white" alt="PHP" /></a> |
+| [🏥 Meena-IVF-Redesign](https://github.com/Nussssu/Meena-IVF-Redesign) | Modern redesign of a healthcare/IVF website | <a href="https://github.com/Nussssu"><img src="https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white" alt="TS" /></a> |
+| [🎤 Freelencer-Summit-Bangladesh2026](https://github.com/Nussssu/Freelencer-Summit-Bangladesh2026) | Event website for Freelancer Summit Bangladesh 2026 | <a href="https://github.com/Nussssu"><img src="https://img.shields.io/badge/-PHP-777BB4?logo=php&logoColor=white" alt="PHP" /></a> |
+| [👟 shoe_e-commerce](https://github.com/Nussssu/shoe_e-commerce) | Shoe e-commerce store | <a href="https://github.com/Nussssu"><img src="https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JS" /></a> |
+| [🧠 MRI_Brain_Tumor_Prediction](https://github.com/Nussssu/MRI_Brain_Tumor_Prediction) | Multiclass brain tumor classification from MRI images using Deep Learning | <a href="https://github.com/Nussssu"><img src="https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white" alt="Python" /></a> |
+| [🩺 Diabetes-Classification-with-ML](https://github.com/Nussssu/Diabetes-Classification-with-ML) | Diabetes classification with machine learning | <a href="https://github.com/Nussssu"><img src="https://img.shields.io/badge/-Jupyter-F37626?logo=jupyter&logoColor=white" alt="Jupyter" /></a> |
 
 ---
 
@@ -59,8 +59,8 @@
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=Nussssu&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Nussssu&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="Top languages" />
+<a href="https://github.com/Nussssu"><img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=Nussssu&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" /></a>
+<a href="https://github.com/Nussssu"><img height="180" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Nussssu&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="Top languages" /></a>
 
 </div>
 
@@ -68,11 +68,11 @@
 
 <div align="center">
 
-<img width="75%" src="https://streak-stats.demolab.com?user=Nussssu&theme=radical&hide_border=true" alt="GitHub streak" />
+<a href="https://github.com/Nussssu"><img width="75%" src="https://streak-stats.demolab.com?user=Nussssu&theme=radical&hide_border=true" alt="GitHub streak" /></a>
 
 <br/><br/>
 
-<img width="95%" src="https://ghchart.rshah.org/6366f1/Nussssu" alt="Contribution graph" />
+<a href="https://github.com/Nussssu"><img width="95%" src="https://ghchart.rshah.org/6366f1/Nussssu" alt="Contribution graph" /></a>
 
 </div>
 
@@ -91,4 +91,4 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EC4899,100:6366F1&height=100&section=footer" width="100%" alt="footer" />
+<a href="https://github.com/Nussssu"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:EC4899,100:6366F1&height=100&section=footer" width="100%" alt="footer" /></a>
